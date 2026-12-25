@@ -28,9 +28,8 @@ Du möchtest bei uns bleiben und deine DNS-Einträge mit unserem Manager verwalt
 
 **Unsere Standard-Nameserver sind:**
 ```
-ns1.forgehost.de
-ns2.forgehost.de
-ns3.forgehost.de
+ns1.nerodns.de
+ns2.nerodns.de
 ```
 
 ---
@@ -95,9 +94,8 @@ Bereust du den Wechsel? So wechselst du zurück:
 
 **Unsere Standard-Nameserver:**
 ```
-ns1.forgehost.de
-ns2.forgehost.de
-ns3.forgehost.de
+ns1.nerodns.de
+ns2.nerodns.de
 ```
 
 ---
