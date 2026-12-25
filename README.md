@@ -13,10 +13,10 @@ Willkommen in der gemeinsamen Dokumentation! 📚
 
 | Marke | Webseite | Dashboard | Discord |
 | --- | --- | --- | --- |
-| **neroserv** | [neroserv.de](https://neroserv.de) | [dash.neroserv.de](https://dash.neroserv.de) | |
-| **ForgeHost** | [forgehost.de](https://forgehost.de) | [dash.forgehost.de](https://dash.forgehost.de) | [Beitreten](https://discord.gg/HU5EP9mdtM) |
-| **LootNode** | [lootnode.de](https://lootnode.de) | [dash.lootnode.de](https://dash.lootnode.de) | [Beitreten](https://discord.gg/Y8BnGmyYfD) |
-| **everchunk** | [everchunk.de](https://everchunk.de) | [dash.everchunk.de](https://dash.everchunk.de) | [Beitreten](https://discord.gg/mPPgWewKTq) |
+| **neroserv** | [neroserv.de](https://neroserv.de) | [dash.neroserv.de](https://dash.neroserv.de/login) | |
+| **ForgeHost** | [forgehost.de](https://forgehost.de) | [dash.forgehost.de](https://dash.forgehost.de/login) | [Beitreten](https://discord.gg/HU5EP9mdtM) |
+| **LootNode** | [lootnode.de](https://lootnode.de) | [dash.lootnode.de](https://dash.lootnode.de/login) | [Beitreten](https://discord.gg/Y8BnGmyYfD) |
+| **everchunk** | [everchunk.de](https://everchunk.de) | [dash.everchunk.de](https://dash.everchunk.de/login) | [Beitreten](https://discord.gg/mPPgWewKTq) |
 
 Online lesen kannst du sie auf [docs.forgehost.de](https://docs.forgehost.de) und [everchunk.de](https://everchunk.de/dokumentation.html).
 
