@@ -1,9 +1,32 @@
 import { defineConfig } from 'vitepress'
 
+const siteUrl = 'https://docs.forgehost.de'
+
+// VitePress-Beispielseiten gehören nicht in die Suche
+const hiddenPages = ['api-examples', 'markdown-examples']
+
+const canonicalUrl = (relativePath: string): string =>
+  `${siteUrl}/${relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '.html')}`
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   srcDir: "docs",
   lang: "de-DE",
+
+  sitemap: {
+    hostname: siteUrl,
+    transformItems: (items) => items.filter((item) => !hiddenPages.includes(item.url.replace(/\.html$/, '')))
+  },
+
+  transformHead: ({ pageData }) => {
+    if (pageData.isNotFound) {
+      return []
+    }
+
+    return hiddenPages.includes(pageData.relativePath.replace(/\.md$/, ''))
+      ? [['meta', { name: 'robots', content: 'noindex' }]]
+      : [['link', { rel: 'canonical', href: canonicalUrl(pageData.relativePath) }]]
+  },
 
   title: "Dokumentation",
   description: "Willkommen in der offiziellen ForgeHost Dokumentation",
